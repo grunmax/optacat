@@ -74,11 +74,23 @@
             margin-bottom: 30px;
         }
 
-        p.footer {
-            font-size: 0.9rem;
+        p.watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-18deg);
+            font-size: clamp(1.5rem, 3.8vw, 3.5rem);
+            font-weight: 700;
             font-style: italic;
-            color: var(--secondary-accent);
-            margin-bottom: 30px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            color: rgba(102, 252, 241, 0.06);
+            text-shadow: 0 0 20px rgba(102, 252, 241, 0.03);
+            z-index: 20;
+            pointer-events: none;
+            user-select: none;
+            margin: 0;
         }
 
         p.description {
@@ -153,6 +165,9 @@
 <body>
 
     <div class="room"></div>
+    <p class="watermark">
+        semper fidelis semper felidae
+    </p>
 
     <div class="content">
         <h1>Opta<span>cat</span></h1>
@@ -163,7 +178,6 @@
             From that graph it measures what a process rested on, where it broke,<br>
             and what led to the outcome.
         </p>
-
         <div class="artifacts">
             <a href="Apollo13_OC.pdf" target="_blank" class="pdf-link">
                 <span class="pdf-badge">PDF</span>
@@ -189,9 +203,6 @@
     <div class="content">
         <p class="description">
             2026
-        </p>
-        <p class="footer">
-            semper fidelis semper felidae
         </p>
     </div>
 
